@@ -1,0 +1,4 @@
+﻿Shift_ID,Shift_Name,Shift_Start,Shift_End,Break_Minutes
+S01,General,09:00:00,18:00:00,60
+S02,Morning,06:00:00,15:00:00,60
+S03,Evening,14:00:00,23:00:00,60

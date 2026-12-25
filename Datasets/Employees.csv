@@ -1,0 +1,201 @@
+﻿Employee_ID,Employee_Name,Gender,Department,Designation,Joining_Date,Employment_Type,Monthly_Salary,Shift_ID
+EMP0001,Ananya Murthy,Female,Operations,Operations Associate,2024-11-07,Permanent,18000,S02
+EMP0002,Deepa Shah,Female,Operations,Operations Executive,2023-12-02,Permanent,35500,S01
+EMP0003,Shruti Kumar,Female,Operations,Team Lead,2019-10-18,Permanent,63500,S01
+EMP0004,Arjun Raman,Male,Operations,Operations Executive,2020-04-01,Permanent,42000,S01
+EMP0005,Meera Murthy,Female,Operations,Operations Associate,2019-08-07,Permanent,30000,S03
+EMP0006,Yamini Iyer,Female,operations,Team Lead,2019-05-25,Permanent,48500,S02
+EMP0007,Kritika Verma,Female,Operations,Operations Manager,2019-06-27,Permanent,109000,S01
+EMP0008,Gokul Mishra,Male,Operations,Operations Associate,2019-02-14,Permanent,24500,S01
+EMP0009,Ashwin Krishnan,Male,Operations,Operations Associate,2021-03-05,Permanent,19500,S03
+EMP0010,Rajesh Raman,Male,Operations,Operations Associate,2019-07-04,Permanent,24000,S03
+EMP0011,Rohit Mehta ,Male,Operations,Operations Executive,2023-04-02,Permanent,36500,S02
+EMP0012,Keerthana Iyer,Female,Operations,Operations Associate,2023-03-19,Permanent,24500,S01
+EMP0013,Aparna Murthy,Female,Operations,Operations Associate,2019-01-01,Permanent,18500,S02
+EMP0014,Rajesh Patel,Male,operations,Operations Executive,2023-08-16,Permanent,39000,S03
+EMP0015,Harish Narayanan,Male,Operations,Operations Executive,2022-02-19,Permanent,26500,S02
+EMP0016,Dinesh Sharma,Male,Operations,Team Lead,2017-08-24,Permanent,49500,S03
+EMP0017,Raghav Gupta ,Male,Operations,Team Lead,2015-05-25,Permanent,59500,S01
+EMP0018,Siddharth Mehta,Male,Operations,Operations Associate,2019-08-19,Permanent,29500,S02
+EMP0019,Keerthana Shah,Female, Operations ,Operations Executive,2020-05-14,Permanent,39500,S02
+EMP0020,Aparna Menon,Female,Operations,Operations Executive,2024-10-28,Permanent,37000,S03
+EMP0021,Balaji Das,Male,Operations,Operations Associate,2023-07-08,Permanent,28500,S03
+EMP0022,Ishita Joshi,Female,Operations,Operations Executive,2020-11-29,Permanent,39500,S03
+EMP0023,Amit Singh,Male,Operations,Operations Executive,2021-08-30,Permanent,32500,S03
+EMP0024,Deepak Iyer,Male,Operations,Team Lead,2018-11-26,Permanent,51000,S03
+EMP0025,Shruti Rao,Female,Operations,Team Lead,2020-06-26,Permanent,47000,S01
+EMP0026,Ananya Chandra ,Female,Operations,Team Lead,2020-12-23,Permanent,43500,S01
+EMP0027,Rohit Chandra,Male,Operations,Operations Manager,2015-10-13,Permanent,103500,S01
+EMP0028,Bharath Bhat,Male,Operations,Operations Associate,2023-03-10,Permanent,25000,S02
+EMP0029,Kavya Sharma,Female,Operations,Operations Executive,2019-05-03,Permanent,30000,S03
+EMP0030,Yash Bhat,Male,Operations,Operations Associate,2024-12-21,Permanent,21500,S02
+EMP0031,Naveen Iyer,Male,Operations,Team Lead,2018-07-11,Permanent,53000,S01
+EMP0032,Vikram Sharma,Male,Operations,Operations Executive,2019-04-06,Permanent,30000,S02
+EMP0033,Ashwin Saxena,Male,Operations,Team Lead,2024-12-28,Fixed-Term,57000,S02
+EMP0034,Surya Verma,Male,Operations,Operations Executive,2020-07-11,Permanent,28500,S02
+EMP0035,Ganesh Raman,Male,Operations,Operations Associate,2024-02-14,Permanent,21000,S02
+EMP0036,Ganesh Patel,Male,Operations,Team Lead,2018-05-22,Permanent,67000,S01
+EMP0037,Sahana Saxena,Female,Operations,Operations Executive,2024-09-08,Permanent,33000,S02
+EMP0038,Prakash Sinha,Male,Operations,Operations Executive,2019-03-31,Permanent,37500,S02
+EMP0039,Ashwin Gupta,Male,Operations,Operations Executive,2023-08-17,Permanent,27500,S01
+EMP0040,Senthil Menon,Male,Operations,Operations Executive,2020-10-15,Permanent,28000,S03
+EMP0041,Amit Bhat,Male,Operations,Operations Associate,2019-11-07,Fixed-Term,25000,S03
+EMP0042,Vikram Nair,Male,Operations,Operations Executive,2021-11-04,Permanent,31000,S01
+EMP0043,Mohan Bhat,Male,Operations,Operations Associate,2019-10-01,Permanent,29000,S01
+EMP0044,Suresh Menon,Male,Operations,Operations Associate,2019-04-28,Permanent,18500,S01
+EMP0045,Vinay Mishra,Male,Operations,Team Lead,2020-11-20,Permanent,54000,S02
+EMP0046,Suresh Das,Male,Operations,Team Lead,2024-12-29,Fixed-Term,56000,S02
+EMP0047,Kalyani Prasad,Female,Sales,Sales Associate,2020-08-02,Permanent,23000,S01
+EMP0048,Vivek Rajan,Male,Sales,Sales Lead,2015-10-05,Permanent,53500,S01
+EMP0049,Kalyani Saxena,Female,Sales,Sales Executive,2024-01-30,Permanent,29000,S01
+EMP0050,Nivetha Murthy,Female,SALES,Sales Manager,2021-10-23,Permanent,74500,S01
+EMP0051,Ishita Rajan,Female,Sales,Sales Manager,2015-08-09,Permanent,72000,S01
+EMP0052,Kavya Sinha,Female,Sales,Sales Executive,2019-06-02,Permanent,34000,S01
+EMP0053,Deepa Das,Female,SALES,Sales Associate,2024-07-09,Permanent,31000,S01
+EMP0054,Vaishnavi Subramanian,Female,Sales,Sales Executive,2020-10-28,Permanent,30000,S01
+EMP0055,Ishita Saxena,Female,Sales,Sales Executive,2021-05-18,Permanent,37000,S01
+EMP0056,Gokul Singh,Male,Sales,Sales Lead,2015-09-20,Permanent,46000,S01
+EMP0057,Akash Das,Male,Sales,Sales Associate,2023-03-15,Permanent,27000,S01
+EMP0058,Ganesh Nair,Male,Sales,Sales Executive,2023-10-24,Permanent,44000,S01
+EMP0059,Aparna Shah,Female,Sales,Sales Lead,2019-09-28,Permanent,53000,S01
+EMP0060,Kavya Shah,Female,Sales,Sales Executive,2022-07-09,Permanent,32000,S01
+EMP0061,Aparna Subramanian,Female,Sales,Sales Associate,2020-05-20,Fixed-Term,23000,S01
+EMP0062,Shruti Das,Female,Sales,Sales Executive,2020-08-07,Permanent,36500,S01
+EMP0063,Vinay Krishnan,Male,Sales,Sales Executive,2019-10-22,Fixed-Term,34000,S01
+EMP0064,Divya Subramanian,Female,Sales,Sales Lead,2018-08-10,Permanent,59500,S01
+EMP0065,Mohan Subramanian,Male,Sales,Sales Lead,2024-02-06,Permanent,64500,S01
+EMP0066,Dinesh Menon,Male,Sales,Sales Associate,2020-08-03,Permanent,23000,S01
+EMP0067,Radha Nair,Female,Sales,Sales Lead,2024-11-15,Permanent,53500,S01
+EMP0068,Anjali Das ,Female,Sales,Sales Associate,2021-11-13,Permanent,24000,S01
+EMP0069,Pradeep Patel,Male,Sales,Sales Executive,2020-06-03,Permanent,26500,S01
+EMP0070,Revathi Murthy,Female,Sales,Sales Executive,2021-04-29,Permanent,42000,S01
+EMP0071,Akshaya Saxena,Female,Sales,Sales Associate,2024-01-10,Permanent,19500,S01
+EMP0072,Preethi Verma,Female,Sales,Sales Associate,2024-03-25,Permanent,22000,S01
+EMP0073,Aditya Mehta,Male,Sales,Sales Executive,2020-03-12,Fixed-Term,28000,S01
+EMP0074,Varun Mishra,Male,Sales,Sales Executive,2019-02-03,Fixed-Term,37000,S01
+EMP0075,Shruti Singh,Female, Sales ,Sales Associate,2024-04-04,Permanent,20000,S01
+EMP0076,Aishwarya Raman,Female,Sales,Sales Associate,2020-02-28,Permanent,31000,S01
+EMP0077,Nikhil Saxena,Male, Sales ,Sales Executive,2020-09-11,Permanent,35500,S01
+EMP0078,Anu Menon,Female,Sales,Sales Executive,2024-07-22,Fixed-Term,44500,S01
+EMP0079,Kiran Shah,Male,IT,IT Manager,2019-05-15,Permanent,150000,S01
+EMP0080,Meera Rajan,Female,IT,Senior IT Analyst,2015-02-23,Permanent,71500,S01
+EMP0081,Vivek Gupta,Male,IT,Senior IT Analyst,2016-01-12,Permanent,91500,S01
+EMP0082,Dinesh Kumar,Male,IT,IT Support Associate,2020-09-21,Fixed-Term,36000,S03
+EMP0083,Shalini Chandra,Female,IT,Software Analyst,2021-06-27,Permanent,53000,S01
+EMP0084,Preethi Raman,Female,IT,IT Support Associate,2022-10-20,Permanent,34000,S01
+EMP0085,Harini Kumar,Female,IT,Software Analyst,2022-08-02,Permanent,62500,S02
+EMP0086,Tanvi Sinha,Female,IT,Software Analyst,2019-04-18,Permanent,38500,S01
+EMP0087,Bhavya Murthy,Female,IT,IT Support Associate,2023-06-30,Permanent,36500,S01
+EMP0088,Aparna Bhat,Female,IT,IT Support Associate,2024-05-29,Fixed-Term,37000,S03
+EMP0089,Keerthana Kumar,Female,IT,IT Support Associate,2024-08-18,Permanent,24500,S01
+EMP0090,Deepak Gupta,Male,IT,Software Analyst,2021-07-25,Permanent,47000,S01
+EMP0091,Mohan Shah,Male,IT,IT Support Associate,2023-10-23,Permanent,38000,S02
+EMP0092,Riya Reddy,Female,IT,IT Support Associate,2023-10-05,Permanent,38500,S01
+EMP0093,Deepak Patel,Male,IT,IT Support Associate,2020-01-19,Permanent,33500,S01
+EMP0094,Lakshmi Narayanan,Female,it,Software Analyst,2021-10-18,Permanent,51000,S01
+EMP0095,Pradeep Shah ,Male,IT,Software Analyst,2024-01-15,Permanent,63000,S01
+EMP0096,Suresh Bhat,Male,IT,Software Analyst,2019-05-26,Permanent,46000,S01
+EMP0097,Anu Nair,Female,IT,IT Support Associate,2020-06-03,Permanent,25500,S01
+EMP0098,Arjun Rajan,Male,IT,IT Support Associate,2020-07-01,Permanent,24000,S01
+EMP0099,Dinesh Patel,Male,IT,IT Support Associate,2019-02-25,Permanent,37500,S01
+EMP0100,Arjun Reddy,Male,IT,Software Analyst,2020-02-10,Permanent,45000,S01
+EMP0101,Hari Bhat,Male,IT,Senior IT Analyst,2020-08-30,Permanent,82000,S01
+EMP0102,Hari Rajan,Male,IT,IT Support Associate,2024-02-23,Permanent,25000,S01
+EMP0103,Ajay Yadav,Male,IT,IT Support Associate,2022-10-16,Permanent,30000,S01
+EMP0104,Yamini Mishra,Female,IT,IT Manager,2018-12-25,Permanent,132000,S01
+EMP0105,Anand Verma,Male, IT ,IT Support Associate,2023-05-31,Permanent,27500,S02
+EMP0106,Harish Reddy,Male,IT,Software Analyst,2020-01-18,Permanent,52500,S01
+EMP0107,Anu Rajan,Female,IT,Senior IT Analyst,2022-05-21,Permanent,72500,S03
+EMP0108,Gayathri Saxena,Female,Customer Support,Support Associate,2021-02-09,Permanent,18000,S03
+EMP0109,Divya Nair ,Female,Customer Support,Support Executive,2023-01-26,Permanent,30000,S03
+EMP0110,Ishita Murthy,Female,Customer Support,Support Manager,2017-01-30,Permanent,81000,S01
+EMP0111,Priya Rajan,Female,Customer Support,Support Executive,2021-01-02,Permanent,25500,S01
+EMP0112,Vaishnavi Bhat,Female,customer support,Support Executive,2024-12-16,Fixed-Term,27000,S03
+EMP0113,Ganesh Narayanan,Male,Customer Support,Support Manager,2018-08-10,Permanent,89000,S01
+EMP0114,Shruti Pillai,Female,Customer Support,Team Lead,2024-11-01,Permanent,42500,S03
+EMP0115,Ishita Iyer,Female,Customer Support,Support Manager,2016-11-19,Permanent,78000,S01
+EMP0116,Ganesh Sharma,Male,Customer Support,Support Executive,2020-12-23,Permanent,38000,S02
+EMP0117,Akshaya Menon,Female,Customer Support,Team Lead,2024-01-20,Permanent,41000,S02
+EMP0118,Lakshmi Mehta,Female,Customer Support,Support Executive,2019-02-20,Permanent,33000,S03
+EMP0119,Divya Sharma,Female,Customer Support,Support Executive,2021-06-26,Permanent,30000,S03
+EMP0120,Neha Menon,Female,Customer Support,Support Associate,2019-01-29,Permanent,21500,S02
+EMP0121,Dinesh Rao ,Male,Customer Support,Support Executive,2022-07-11,Permanent,30000,S03
+EMP0122,Lakshmi Pillai,Female,Customer Support,Support Executive,2024-01-13,Permanent,24000,S03
+EMP0123,Harini Sharma,Female,Customer Support,Team Lead,2017-09-15,Permanent,47000,S01
+EMP0124,Yash Patel,Male,Customer Support,Team Lead,2017-07-17,Fixed-Term,59500,S01
+EMP0125,Neha Mishra,Female,Customer Support,Support Executive,2019-12-21,Permanent,24500,S02
+EMP0126,Ramesh Krishnan,Male,Customer Support,Support Executive,2024-06-21,Permanent,39000,S03
+EMP0127,Senthil Bhat,Male,Customer Support,Support Executive,2024-03-15,Permanent,24000,S03
+EMP0128,Tanvi Shah,Female,Customer Support,Support Executive,2019-12-09,Permanent,37000,S03
+EMP0129,Bharath Rajan,Male,Customer Support,Support Executive,2019-02-26,Permanent,29500,S02
+EMP0130,Suresh Shah,Male,Customer Support,Support Associate,2024-01-23,Permanent,21000,S03
+EMP0131,Ishita Pandey,Female,customer support,Support Executive,2023-01-12,Permanent,33000,S03
+EMP0132,Surya Reddy,Male,Customer Support,Support Associate,2019-11-19,Permanent,21500,S03
+EMP0133,Sneha Rao,Female,Customer Support,Team Lead,2018-06-24,Permanent,45500,S03
+EMP0134,Radha Sharma,Female,Customer Support,Team Lead,2020-04-17,Fixed-Term,50500,S02
+EMP0135,Rahul Subramanian,Male,Customer Support,Support Associate,2024-11-19,Permanent,22000,S02
+EMP0136,Senthil Pillai,Male,Customer Support,Support Executive,2020-11-07,Permanent,32000,S03
+EMP0137,Dinesh Reddy,Male,Finance,Finance Executive,2023-02-27,Permanent,32000,S01
+EMP0138,Radha Patel,Female,Finance,Accounts Assistant,2021-05-20,Permanent,22000,S01
+EMP0139,Meera Reddy,Female,Finance,Senior Accountant,2018-10-16,Permanent,63500,S01
+EMP0140,Sahana Gupta,Female,Finance,Accounts Assistant,2019-03-26,Permanent,23500,S01
+EMP0141,Siddharth Verma,Male,Finance,Finance Executive,2024-05-29,Permanent,34500,S01
+EMP0142,Vidya Sinha,Female,Finance,Finance Executive,2021-07-20,Permanent,46000,S01
+EMP0143,Ajay Patel,Male,Finance,Accounts Assistant,2022-10-29,Permanent,31000,S01
+EMP0144,Nikhil Verma,Male,Finance,Accounts Assistant,2024-02-11,Permanent,25500,S01
+EMP0145,Nikhil Bhat,Male,Finance,Finance Executive,2020-10-10,Permanent,42000,S01
+EMP0146,Arjun Sharma,Male,Finance,Senior Accountant,2022-12-02,Permanent,65000,S01
+EMP0147,Radha Yadav,Female,Finance,Finance Manager,2019-08-15,Permanent,101500,S01
+EMP0148,Aishwarya Shah,Female,Finance,Accounts Assistant,2023-02-09,Permanent,32000,S01
+EMP0149,Shalini Menon,Female,Finance,Accounts Assistant,2021-10-04,Permanent,28000,S01
+EMP0150,Saravanan Pandey ,Male,Finance,Senior Accountant,2022-09-05,Permanent,66500,S01
+EMP0151,Nivetha Narayanan,Female,Finance,Finance Executive,2023-11-20,Permanent,43000,S01
+EMP0152,Anu Das,Female,Finance,Finance Manager,2016-10-22,Permanent,96000,S01
+EMP0153,Nivetha Gupta,Female,Finance,Finance Executive,2023-02-03,Permanent,45500,S01
+EMP0154,Ajay Chandra,Male,Finance,Accounts Assistant,2020-04-24,Permanent,32000,S01
+EMP0155,Vignesh Kumar,Male,Finance,Senior Accountant,2023-04-09,Fixed-Term,56000,S01
+EMP0156,Nisha Mehta,Female,Human Resources,HR Assistant,2021-03-30,Permanent,25500,S01
+EMP0157,Ganesh Reddy,Male,human resources,HR Executive,2021-01-02,Permanent,37500,S01
+EMP0158,Vikram Pillai,Male,Human Resources,HR Manager,2019-10-28,Permanent,80000,S01
+EMP0159,Sneha Subramanian,Female,HUMAN RESOURCES,HR Executive,2023-01-29,Permanent,35000,S01
+EMP0160,Yamini Gupta,Female,Human Resources,HR Assistant,2020-08-24,Permanent,27500,S01
+EMP0161,Nivetha Bhat,Female,Human Resources,HR Manager,2017-04-27,Permanent,85000,S01
+EMP0162,Neha Iyer,Female, Human Resources ,HR Executive,2019-02-01,Permanent,41000,S01
+EMP0163,Ajay Sharma,Male,Human Resources,HR Lead,2017-10-21,Permanent,55000,S01
+EMP0164,Balaji Rao,Male,HUMAN RESOURCES,HR Assistant,2023-05-03,Permanent,20500,S01
+EMP0165,Akash Rao,Male,Human Resources,HR Lead,2024-03-20,Permanent,61500,S01
+EMP0166,Raghav Joshi,Male,HUMAN RESOURCES,HR Lead,2023-10-09,Permanent,56500,S01
+EMP0167,Amit Rajan,Male,Human Resources,HR Assistant,2019-09-13,Permanent,25000,S01
+EMP0168,Pavithra Saxena,Female,Human Resources,HR Assistant,2019-10-15,Permanent,22000,S01
+EMP0169,Kiran Pandey,Male,Human Resources,HR Assistant,2021-09-20,Permanent,27500,S01
+EMP0170,Priya Yadav,Female,Marketing,Marketing Associate,2023-12-11,Permanent,21000,S01
+EMP0171,Vaishnavi Verma,Female,Marketing,Marketing Executive,2019-07-03,Permanent,42000,S01
+EMP0172,Surya Narayanan,Male, Marketing ,Marketing Associate,2021-09-02,Permanent,27000,S01
+EMP0173,Varun Sharma,Male,Marketing,Marketing Associate,2021-11-22,Permanent,27500,S01
+EMP0174,Deepa Yadav,Female,Marketing,Marketing Associate,2023-10-17,Permanent,24500,S01
+EMP0175,Nandhini Reddy,Female,Marketing,Marketing Associate,2019-06-21,Permanent,24500,S01
+EMP0176,Pavithra Pillai,Female,Marketing,Marketing Executive,2019-03-15,Permanent,44000,S01
+EMP0177,Vikram Verma,Male,Marketing,Marketing Executive,2020-11-06,Permanent,33500,S01
+EMP0178,Tanvi Nair,Female,Marketing,Marketing Associate,2024-11-28,Permanent,26500,S01
+EMP0179,Bharath Iyer,Male,Marketing,Marketing Executive,2019-12-25,Permanent,47000,S01
+EMP0180,Sneha Prasad,Female,Marketing,Marketing Executive,2023-04-01,Permanent,48500,S01
+EMP0181,Nandhini Raman,Female,Marketing,Marketing Lead,2022-09-29,Permanent,60500,S01
+EMP0182,Anjali Yadav,Female,Marketing,Marketing Associate,2023-09-12,Permanent,32000,S01
+EMP0183,Anu Gupta,Female,Marketing,Marketing Executive,2022-03-09,Fixed-Term,48500,S01
+EMP0184,Keerthana Sinha,Female,Marketing,Marketing Lead,2024-11-10,Permanent,72000,S01
+EMP0185,Swetha Reddy,Female,Administration,Admin Executive,2020-11-18,Permanent,37000,S02
+EMP0186,Nikhil Sharma,Male,Administration,Admin Executive,2023-01-17,Permanent,26500,S01
+EMP0187,Vignesh Prasad,Male,Administration,Admin Assistant,2022-05-04,Fixed-Term,20500,S01
+EMP0188,Janani Prasad,Female,Administration,Admin Lead,2018-01-19,Permanent,59500,S01
+EMP0189,Gayathri Menon,Female,Administration,Admin Assistant,2019-03-25,Permanent,22500,S01
+EMP0190,Prakash Rao,Male,Administration,Admin Assistant,2021-09-20,Permanent,27500,S01
+EMP0191,Rajesh Iyer,Male,Administration,Admin Assistant,2023-09-27,Permanent,20500,S01
+EMP0192,Yash Joshi,Male,Administration,Admin Manager,2017-04-27,Permanent,67500,S01
+EMP0193,Nikhil Rao,Male,Administration,Admin Lead,2023-06-13,Permanent,48500,S01
+EMP0194,Aishwarya Murthy,Female,Administration,Admin Lead,2020-03-31,Permanent,42500,S01
+EMP0195,Arjun Narayanan,Male,Administration,Admin Lead,2019-01-19,Fixed-Term,60000,S01
+EMP0196,Nandhini Krishnan,Female,Administration,Admin Executive,2024-03-31,Permanent,34000,S01
+EMP0197,Nandhini Yadav,Female,Administration,Admin Executive,2019-06-09,Permanent,33000,S03
+EMP0198,Sangeetha Shah,Female,Administration,Admin Lead,2017-03-21,Permanent,44000,S01
+EMP0199,Bharath Krishnan,Male,Administration,Admin Assistant,2021-11-22,Permanent,27500,S02
+EMP0200,Rohit Singh ,Male, Administration ,Admin Assistant,2023-10-28,Permanent,26500,S01
